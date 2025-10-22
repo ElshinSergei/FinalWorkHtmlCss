@@ -1,0 +1,37 @@
+.headlines {
+   display: flex;
+   justify-content: space-between;
+   background-color: #CCE5FF;
+   padding: 15px 130px 15px 50px;
+   margin: 30px 50px;
+   width: 1100px;
+   border-radius: 5px;
+}
+.avatar {
+   margin: 50px;
+}
+.butAvatar {
+   margin-left: 20px;
+   padding: 5px 15px;
+   background-color: #6C757D;
+   color: #ffffff;
+   font-size: 15px;
+   border-radius: 8px;
+}
+.setting {
+   display: flex;
+   justify-content: space-between;
+}
+.setting1 {
+   width: 430px;
+}
+.setting2 {
+   width: 430px;
+   margin-right: 50px;
+}
+.butSettings {
+   width: 430px;
+   background-color: #6C757D;
+   border-radius: 5px;
+   color: #ffffff;
+}
